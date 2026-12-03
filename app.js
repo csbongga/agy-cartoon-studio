@@ -18,6 +18,13 @@
     friend_right: { label: "👔 เพื่อนเสื้อสก๊อต", cls: "spk-friend_right" },
     senior: { label: "💪 รุ่นพี่ไอดอล 100%", cls: "spk-senior" },
     junior_tall: { label: "🤩 รุ่นน้องผู้เลื่อมใส", cls: "spk-junior_tall" },
+    doctor: { label: "👨‍⚕️ คุณหมอ", cls: "spk-doctor" },
+    nurse: { label: "👩‍⚕️ คุณพยาบาล", cls: "spk-nurse" },
+    patient: { label: "🤕 คนไข้", cls: "spk-patient" },
+    barista: { label: "☕ บาริสต้า", cls: "spk-barista" },
+    customer: { label: "🙋 ลูกค้า", cls: "spk-customer" },
+    chef: { label: "🍜 พ่อค้า/เชฟ", cls: "spk-chef" },
+    trainer: { label: "🏋️ เทรนเนอร์", cls: "spk-trainer" },
   };
 
   const POSTED_STORAGE_KEY = "agy_tiktok_posted_eps";
@@ -135,7 +142,16 @@
   }
 
   function getSpeakerInfo(speakerKey) {
-    return SPEAKER_META[speakerKey] || SPEAKER_META.narrator;
+    const raw = String(speakerKey ?? "").trim();
+    if (!raw) return SPEAKER_META.narrator;
+    if (Object.prototype.hasOwnProperty.call(SPEAKER_META, raw)) {
+      return SPEAKER_META[raw];
+    }
+    const lower = raw.toLowerCase();
+    if (Object.prototype.hasOwnProperty.call(SPEAKER_META, lower)) {
+      return SPEAKER_META[lower];
+    }
+    return { label: `💬 ${raw}`, cls: "spk-default" };
   }
 
   // ------------------------------------------------------------------
@@ -517,7 +533,7 @@
             </div>
             <div class="scene-card-content">
               <div class="scene-card-head">
-                <span class="hud-speaker-badge ${spk.cls}">${spk.label}</span>
+                <span class="hud-speaker-badge ${spk.cls}">${escapeHtml(spk.label)}</span>
                 <span class="scene-time-range">${startStr}s – ${endStr}s</span>
               </div>
               <div class="scene-voice-tag">

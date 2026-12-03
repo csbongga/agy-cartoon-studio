@@ -2384,5 +2384,332 @@ window.AGY_EPISODES = [
         "preview_url": "previews/ep9/scene_08_preview.png"
       }
     ]
+  },
+  {
+    "id": "ep10",
+    "number": 10,
+    "title": "เมื่อสามีลองใจภรรยา: 'ถ้าผมตาย เธอจะร้องไห้กี่วัน?' — คำตอบทำหน้าชา!",
+    "short_title": "EP.10 ถ้าผมตาย... เธอจะร้องไห้กี่วัน?",
+    "category": "มุกครอบครัว",
+    "video_url": "videos/ep10.mp4",
+    "srt_url": "subtitles/ep10.srt",
+    "thumbnail_url": "previews/ep10/scene_07_preview.png",
+    "total_duration_sec": 44.842,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "tiktok": {
+      "hook_title": "สามีซึ้งถามภรรยา: 'ถ้าผมตาย เธอจะร้องไห้กี่วัน?' ...คำตอบทำหน้าชา! 💔😂",
+      "caption_viral": "สามีเกิดอารมณ์ซึ้งถามภรรยา 'ถ้าวันนึงผมตายไป เธอจะร้องไห้กี่วัน?' ภรรยาตอบนิ่งๆ 'คงร้องไห้จนขาดใจเลยล่ะ!' สามีดีใจน้ำตาซึม นึกว่ารักสุดหัวใจ... ที่ไหนได้ 'แค้นตัวเองที่ดันเผลอเซ็นชื่อแต่งงานกับคุณมาตั้งหลายปีต่างหาก!' พีคในพีค พ่อบ้านหน้าชา! 🤣💍 #มุกครอบครัว #เรื่องผัวเมีย #การ์ตูนตลก",
+      "caption_short": "นึกว่าจะซึ้งน้ำตาแตก... ที่แท้เมียร้องไห้เพราะแค้นตัวเองที่แต่งงานด้วย! 😭🤣 #พ่อบ้านใจกล้า #มุกฮา",
+      "caption_question": "ถ้าคุณถามแฟนคำถามนี้ คิดว่าแฟนจะตอบว่าอะไร? 1.ร้องไห้ 3 วัน 2.จัดงานเลี้ยง 3.ตอบเหมือนในคลิป! 😂👇",
+      "hashtags": [
+        "#การ์ตูนตลก",
+        "#มุกฮา",
+        "#มุกครอบครัว",
+        "#เรื่องผัวเมีย",
+        "#พ่อบ้านใจกล้า",
+        "#ความรัก",
+        "#คลิปตลก",
+        "#TikTokตลก",
+        "#AGYCartoon"
+      ],
+      "cover_scene": "scene_07",
+      "cover_url": "previews/ep10/scene_07_preview.png",
+      "download_filename": "AGY_TikTok_EP10_couple_crying_test.mp4",
+      "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
+    },
+    "scenes": [
+      {
+        "id": "scene_01",
+        "index": 1,
+        "speaker": "narrator",
+        "voice": "th-TH-NiwatNeural",
+        "voice_rate": "+10%",
+        "voice_pitch": "+0Hz",
+        "voiceover": "มุกฮาๆ ของคู่รัก... คืนวันหนึ่ง สามีเกิดอารมณ์ซึ้ง อยากลองใจภรรยาขึ้นมาซะงั้น!",
+        "subtitle_lines": [
+          "มุกฮาๆ ของคู่รัก...",
+          "คืนหนึ่ง สามีเกิดอารมณ์ซึ้ง",
+          "อยากลองใจภรรยาขึ้นมาซะงั้น!"
+        ],
+        "camera": "couple_two_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "มุกครอบครัว — คำถามวัดใจคู่รัก",
+        "hero_expr": "puzzled_listen",
+        "friend_expr": "calm_smile",
+        "boss_expr": "puzzled_listen",
+        "jitter": 1.0,
+        "popup": {
+          "style": "banner",
+          "text": "คำถามวัดใจคู่รัก!!",
+          "color": "blue",
+          "x": 540,
+          "y": 420
+        },
+        "sfx": "pop_alert",
+        "start_sec": 0.0,
+        "end_sec": 4.689,
+        "duration_sec": 4.689,
+        "vo_duration_sec": 4.689,
+        "preview_url": "previews/ep10/scene_01_preview.png"
+      },
+      {
+        "id": "scene_02",
+        "index": 2,
+        "speaker": "husband",
+        "voice": "th-TH-NiwatNeural",
+        "voice_rate": "+8%",
+        "voice_pitch": "-8Hz",
+        "voiceover": "สามีหันไปกระซิบถามเสียงอ้อน... ที่รัก ถ้าวันหนึ่งผมตายไป เธอจะเสียใจแล้วร้องไห้ให้ผมกี่วันเหรอ?",
+        "subtitle_lines": [
+          "\"ที่รัก... ถ้าวันนึงผมตายไป\"",
+          "\"เธอจะเสียใจแล้วร้องไห้\"",
+          "\"ให้ผมกี่วันเหรอ?\""
+        ],
+        "camera": "couple_two_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "มุกครอบครัว — คำถามวัดใจคู่รัก",
+        "hero_expr": "ask_why_3_days",
+        "friend_expr": "calm_smile",
+        "boss_expr": "ask_why_3_days",
+        "jitter": 1.5,
+        "popup": {
+          "style": "speech",
+          "text": "ถ้าผมตาย เธอจะร้องไห้กี่วัน?",
+          "color": "blue",
+          "target": "left",
+          "x": 380,
+          "y": 440
+        },
+        "sfx": "question_chirp",
+        "start_sec": 4.689,
+        "end_sec": 10.191,
+        "duration_sec": 5.502,
+        "vo_duration_sec": 5.502,
+        "preview_url": "previews/ep10/scene_02_preview.png"
+      },
+      {
+        "id": "scene_03",
+        "index": 3,
+        "speaker": "wife",
+        "voice": "th-TH-PremwadeeNeural",
+        "voice_rate": "+6%",
+        "voice_pitch": "+2Hz",
+        "voiceover": "ภรรยาหันมามองหน้าสามีนิ่งๆ แล้วตอบเสียงหนักแน่น ถ้าวันนั้นมาถึง ฉันคงร้องไห้จนขาดใจตายเลยล่ะจ้ะ",
+        "subtitle_lines": [
+          "ภรรยาตอบเสียงหนักแน่น...",
+          "\"ถ้าวันนั้นมาถึง ฉันคงร้องไห้\"",
+          "\"จนขาดใจตายเลยล่ะจ้ะ!\""
+        ],
+        "camera": "couple_two_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "มุกครอบครัว — คำถามวัดใจคู่รัก",
+        "hero_expr": "puzzled_listen",
+        "friend_expr": "calm_talk",
+        "boss_expr": "puzzled_listen",
+        "jitter": 1.0,
+        "popup": {
+          "style": "speech",
+          "text": "คงร้องไห้จนขาดใจเลยล่ะ!",
+          "color": "pink",
+          "target": "right",
+          "x": 690,
+          "y": 440
+        },
+        "sfx": "heartbeat",
+        "start_sec": 10.191,
+        "end_sec": 16.599,
+        "duration_sec": 6.408,
+        "vo_duration_sec": 6.408,
+        "preview_url": "previews/ep10/scene_03_preview.png"
+      },
+      {
+        "id": "scene_04",
+        "index": 4,
+        "speaker": "narrator",
+        "voice": "th-TH-NiwatNeural",
+        "voice_rate": "+10%",
+        "voice_pitch": "+0Hz",
+        "voiceover": "โอ้โห! สามีได้ยินถึงกับน้ำตาซึม แก้มแดงปลั่ง ดีใจสุดขีด นึกว่าภรรยารักตัวเองปานจะกลืนกิน!",
+        "subtitle_lines": [
+          "สามีได้ยินถึงกับน้ำตาซึม!",
+          "แก้มแดงปลั่ง ดีใจสุดขีด",
+          "นึกว่าภรรยารักสุดหัวใจ!"
+        ],
+        "camera": "couple_two_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "รักแท้หรือเปล่า!?",
+        "hero_expr": "hopeful_smile",
+        "friend_expr": "smug_grin",
+        "boss_expr": "hopeful_smile",
+        "jitter": 1.5,
+        "popup": {
+          "style": "thought",
+          "text": "โธ่... ที่รักรักผมขนาดนี้เลย!",
+          "color": "orange",
+          "target": "left",
+          "x": 380,
+          "y": 430
+        },
+        "sfx": "sparkle_chime",
+        "start_sec": 16.599,
+        "end_sec": 21.676,
+        "duration_sec": 5.077,
+        "vo_duration_sec": 5.077,
+        "preview_url": "previews/ep10/scene_04_preview.png"
+      },
+      {
+        "id": "scene_05",
+        "index": 5,
+        "speaker": "husband",
+        "voice": "th-TH-NiwatNeural",
+        "voice_rate": "+8%",
+        "voice_pitch": "-8Hz",
+        "voiceover": "สามีใจฟูถามซ้ำด้วยความปลื้มปริ่ม... โธ่ที่รัก เธอรักผมมากขนาดนั้นเลยเหรอจ๊ะ!",
+        "subtitle_lines": [
+          "สามีใจฟูถามซ้ำอย่างปลื้มใจ",
+          "\"โธ่... ที่รัก รักผมมาก\"",
+          "\"ขนาดนั้นเลยเหรอจ๊ะ!\""
+        ],
+        "camera": "couple_two_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "รักแท้หรือเปล่า!?",
+        "hero_expr": "hopeful_smile",
+        "friend_expr": "calm_smile",
+        "boss_expr": "hopeful_smile",
+        "jitter": 2.0,
+        "popup": {
+          "style": "speech",
+          "text": "รักผมมากขนาดนั้นเลยเหรอ!",
+          "color": "green",
+          "target": "left",
+          "x": 380,
+          "y": 440
+        },
+        "sfx": "fanfare_proud",
+        "start_sec": 21.676,
+        "end_sec": 26.262,
+        "duration_sec": 4.586,
+        "vo_duration_sec": 4.586,
+        "preview_url": "previews/ep10/scene_05_preview.png"
+      },
+      {
+        "id": "scene_06",
+        "index": 6,
+        "speaker": "wife",
+        "voice": "th-TH-PremwadeeNeural",
+        "voice_rate": "+6%",
+        "voice_pitch": "+2Hz",
+        "voiceover": "ภรรยาส่ายหน้าเบาๆ แล้วยิ้มมุมปาก เปล่าหรอกจ้ะ ฉันไม่ได้ร้องไห้เพราะคิดถึงคุณซะหน่อย",
+        "subtitle_lines": [
+          "ภรรยาส่ายหน้าแล้วยิ้มมุมปาก...",
+          "\"เปล่าหรอกจ้ะ! ฉันไม่ได้\"",
+          "\"ร้องไห้เพราะคิดถึงคุณสักหน่อย!\""
+        ],
+        "camera": "couple_two_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "เดี๋ยวก่อน... ความจริงคือ!?",
+        "hero_expr": "puzzled_listen",
+        "friend_expr": "calm_talk",
+        "boss_expr": "puzzled_listen",
+        "jitter": 1.5,
+        "popup": {
+          "style": "speech",
+          "text": "เปล่าจ้ะ... ไม่ได้คิดถึงคุณ!",
+          "color": "red",
+          "target": "right",
+          "x": 690,
+          "y": 440
+        },
+        "sfx": "boing",
+        "start_sec": 26.262,
+        "end_sec": 31.119,
+        "duration_sec": 4.857,
+        "vo_duration_sec": 4.857,
+        "preview_url": "previews/ep10/scene_06_preview.png"
+      },
+      {
+        "id": "scene_07",
+        "index": 7,
+        "speaker": "wife",
+        "voice": "th-TH-PremwadeeNeural",
+        "voice_rate": "+6%",
+        "voice_pitch": "+2Hz",
+        "voiceover": "ที่ฉันร้องไห้จนแทบขาดใจ เพราะเสียใจและแค้นตัวเอง ที่ดันเผลอเซ็นชื่อแต่งงานกับคุณมาตั้งหลายปีต่างหากล่ะ",
+        "subtitle_lines": [
+          "\"ที่ร้องไห้... เพราะแค้นตัวเอง\"",
+          "\"ที่ดันเผลอเซ็นชื่อแต่งงาน\"",
+          "\"กับคุณมาตั้งหลายปีต่างหาก!!\""
+        ],
+        "camera": "couple_punchline_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "ความจริงที่เจ็บปวด!!",
+        "hero_expr": "fuming_speechless",
+        "friend_expr": "turn_laugh_away",
+        "boss_expr": "fuming_speechless",
+        "jitter": 4.0,
+        "popup": {
+          "style": "spiky",
+          "text": "แค้นตัวเองที่แต่งกับคุณตั้งหลายปี!!",
+          "color": "red",
+          "target": "right",
+          "x": 580,
+          "y": 430
+        },
+        "sfx": "boss_shout_slam",
+        "start_sec": 31.119,
+        "end_sec": 37.399,
+        "duration_sec": 6.28,
+        "vo_duration_sec": 6.28,
+        "preview_url": "previews/ep10/scene_07_preview.png"
+      },
+      {
+        "id": "scene_08",
+        "index": 8,
+        "speaker": "narrator",
+        "voice": "th-TH-NiwatNeural",
+        "voice_rate": "+10%",
+        "voice_pitch": "+0Hz",
+        "voiceover": "โถ่พ่อบ้านสายซึ้ง... กะจะถามเอาคำหวาน ดันได้มีดปักกลางใจกลับมาเต็มๆ จนควันออกหูพูดไม่ออกเลยครับ!",
+        "subtitle_lines": [
+          "โถ่... พ่อบ้านสายซึ้ง!",
+          "กะจะเอาคำหวาน ดันได้มีดปักอก",
+          "ควันออกหูพูดไม่ออกเลยครับ!"
+        ],
+        "camera": "couple_punchline_shot",
+        "board_mode": "couple_blue_bg",
+        "board_title": "จบเกม... พ่อบ้านหน้าชา!!",
+        "hero_expr": "fuming_speechless",
+        "friend_expr": "turn_laugh_away",
+        "boss_expr": "fuming_speechless",
+        "jitter": 5.0,
+        "popup": {
+          "style": "dual",
+          "first": {
+            "style": "spiky",
+            "text": "จุกอกพูดไม่ออก!",
+            "color": "red",
+            "target": "left",
+            "x": 285,
+            "y": 350
+          },
+          "second": {
+            "style": "speech",
+            "text": "ฮ่าๆๆ ชีวิตจริงชัดๆ!",
+            "color": "pink",
+            "target": "right",
+            "x": 795,
+            "y": 465
+          }
+        },
+        "sfx": "rimshot_laugh",
+        "start_sec": 37.399,
+        "end_sec": 44.842,
+        "duration_sec": 7.443,
+        "vo_duration_sec": 5.993,
+        "preview_url": "previews/ep10/scene_08_preview.png"
+      }
+    ]
   }
 ];

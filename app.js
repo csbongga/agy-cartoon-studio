@@ -43,6 +43,7 @@
   let ttActiveEpId = null;
   let ttCaptionStyle = "viral";
   let ttDashFilter = "all";
+  let episodeSortOrder = "newest";
 
   // ------------------------------------------------------------------
   // Utilities & Audio/Video Sync
@@ -1427,13 +1428,13 @@
   // ------------------------------------------------------------------
   async function loadEpisodesData() {
     if (Array.isArray(window.AGY_EPISODES) && window.AGY_EPISODES.length) {
-      return window.AGY_EPISODES;
+      return [...window.AGY_EPISODES];
     }
     try {
       const resp = await fetch("data/episodes.json");
       if (resp.ok) {
         const data = await resp.json();
-        if (Array.isArray(data)) return data;
+        if (Array.isArray(data)) return [...data];
       }
     } catch {
       // ignore fallback error
@@ -1441,8 +1442,50 @@
     return [];
   }
 
+  function sortEpisodes(order = "newest") {
+    episodeSortOrder = order === "oldest" ? "oldest" : "newest";
+    const activeEpId = episodes[currentEpIndex] ? episodes[currentEpIndex].id : null;
+    const fsEpId = episodes[fsEpIndex] ? episodes[fsEpIndex].id : null;
+
+    episodes.sort((a, b) => {
+      const numA = Number(a.number) || 0;
+      const numB = Number(b.number) || 0;
+      return episodeSortOrder === "oldest" ? numA - numB : numB - numA;
+    });
+
+    if (activeEpId) {
+      const idx = episodes.findIndex((ep) => ep.id === activeEpId);
+      if (idx >= 0) currentEpIndex = idx;
+    }
+    if (fsEpId) {
+      const idx = episodes.findIndex((ep) => ep.id === fsEpId);
+      if (idx >= 0) fsEpIndex = idx;
+    }
+  }
+
+  function initHomeSortControls() {
+    const btns = document.querySelectorAll("#home-sort-controls [data-sort]");
+    btns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const nextOrder = btn.dataset.sort || "newest";
+        if (nextOrder === episodeSortOrder) return;
+        sortEpisodes(nextOrder);
+        btns.forEach((b) => b.classList.toggle("active", b === btn));
+        renderHomeGallery();
+        renderTikTokDashboard();
+        renderEpisodeCarousel();
+        showToast(
+          nextOrder === "newest"
+            ? "🆕 เรียงจากคลิปล่าสุดก่อนแล้ว (ใหม่ → เก่า)"
+            : "🔢 เรียงจากตอนแรกก่อนแล้ว (เก่า → ใหม่)"
+        );
+      });
+    });
+  }
+
   async function init() {
     initTabs();
+    initHomeSortControls();
     initFullscreenModal();
     initTikTokModal();
     initTikTokDashboardFilters();
@@ -1452,6 +1495,7 @@
 
     episodes = await loadEpisodesData();
     if (episodes.length) {
+      sortEpisodes(episodeSortOrder);
       updateGlobalStatsPill();
       renderHomeGallery();
       renderTikTokDashboard();

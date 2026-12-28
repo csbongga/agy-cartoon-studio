@@ -7095,7 +7095,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep25.mp4",
     "srt_url": "subtitles/ep25.srt",
-    "thumbnail_url": "previews/ep25/scene_01_preview.png",
+    "thumbnail_url": "covers/ep25_cover.png",
     "total_duration_sec": 54.2194,
     "width": 1080,
     "height": 1920,
@@ -7117,7 +7117,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep25/scene_01_preview.png",
+      "cover_url": "covers/ep25_cover.png",
       "download_filename": "AGY_TikTok_EP25_healing_walking_away.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
@@ -7284,7 +7284,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep26.mp4",
     "srt_url": "subtitles/ep26.srt",
-    "thumbnail_url": "previews/ep26/scene_01_preview.png",
+    "thumbnail_url": "covers/ep26_cover.png",
     "total_duration_sec": 53.6149,
     "width": 1080,
     "height": 1920,
@@ -7306,7 +7306,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep26/scene_01_preview.png",
+      "cover_url": "covers/ep26_cover.png",
       "download_filename": "AGY_TikTok_EP26_healing_rest_not_lazy.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
@@ -7471,7 +7471,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep27.mp4",
     "srt_url": "subtitles/ep27.srt",
-    "thumbnail_url": "previews/ep27/scene_01_preview.png",
+    "thumbnail_url": "covers/ep27_cover.png",
     "total_duration_sec": 53.9451,
     "width": 1080,
     "height": 1920,
@@ -7493,7 +7493,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep27/scene_01_preview.png",
+      "cover_url": "covers/ep27_cover.png",
       "download_filename": "AGY_TikTok_EP27_healing_solitude_vs_loneliness.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
@@ -7663,7 +7663,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep28.mp4",
     "srt_url": "subtitles/ep28.srt",
-    "thumbnail_url": "previews/ep28/scene_01_preview.png",
+    "thumbnail_url": "covers/ep28_cover.png",
     "total_duration_sec": 47.3478,
     "width": 1080,
     "height": 1920,
@@ -7685,7 +7685,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep28/scene_01_preview.png",
+      "cover_url": "covers/ep28_cover.png",
       "download_filename": "AGY_TikTok_EP28_healing_kindness_vs_people_pleasing.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
@@ -7848,7 +7848,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep29.mp4",
     "srt_url": "subtitles/ep29.srt",
-    "thumbnail_url": "previews/ep29/scene_01_preview.png",
+    "thumbnail_url": "covers/ep29_cover.png",
     "total_duration_sec": 47.7887,
     "width": 1080,
     "height": 1920,
@@ -7870,7 +7870,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep29/scene_01_preview.png",
+      "cover_url": "covers/ep29_cover.png",
       "download_filename": "AGY_TikTok_EP29_healing_insults_self_worth.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
@@ -8033,7 +8033,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep30.mp4",
     "srt_url": "subtitles/ep30.srt",
-    "thumbnail_url": "previews/ep30/scene_01_preview.png",
+    "thumbnail_url": "covers/ep30_cover.png",
     "total_duration_sec": 73.5334,
     "width": 1080,
     "height": 1920,
@@ -8055,7 +8055,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep30/scene_01_preview.png",
+      "cover_url": "covers/ep30_cover.png",
       "download_filename": "AGY_TikTok_EP30_workplace_boundaries_healing.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
@@ -8252,7 +8252,7 @@ window.AGY_EPISODES = [
     "category": "ฮีลใจ · จิตวิทยา",
     "video_url": "videos/ep31.mp4",
     "srt_url": "subtitles/ep31.srt",
-    "thumbnail_url": "previews/ep31/scene_01_preview.png",
+    "thumbnail_url": "covers/ep31_cover.png",
     "total_duration_sec": 70.992,
     "width": 1080,
     "height": 1920,
@@ -8274,7 +8274,7 @@ window.AGY_EPISODES = [
         "#AGYHealing"
       ],
       "cover_scene": "scene_01",
-      "cover_url": "previews/ep31/scene_01_preview.png",
+      "cover_url": "covers/ep31_cover.png",
       "download_filename": "AGY_TikTok_EP31_healing_work_burnout_feelings.mp4",
       "upload_url": "https://www.tiktok.com/tiktokstudio/upload"
     },
